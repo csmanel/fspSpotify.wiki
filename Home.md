@@ -4,5 +4,5 @@ Welcome to the fspSpotify wiki!
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Frontend Routes and Components](Frontend Routes and Components)
-+ [Backend Routes](Backend Routes)
++ [Frontend Routes and Components](Frontend-Routes-and-Components)
++ [Backend Routes](Backend-Routes)
