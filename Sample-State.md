@@ -1,5 +1,5 @@
 Sample State
-{
+`{
   entities: {
     chirps: {
       1: {
@@ -47,4 +47,4 @@ Sample State
     chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 25 }
-}
+}`
