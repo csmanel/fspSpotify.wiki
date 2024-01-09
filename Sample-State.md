@@ -67,8 +67,8 @@
       }
     },
   },
-  session: {}
-  ui: {}
-  errors: {}
+  session: {},
+  ui: {},
+  errors: {},
 }
 ```
