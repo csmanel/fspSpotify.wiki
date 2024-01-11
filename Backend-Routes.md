@@ -1,5 +1,8 @@
 Backend Routes
 
+### html
+- `GET / - `StaticPagesController#FrontendIndex`
+
 ### `users`
 - `GET /api/users`, return users info
 - `POST /api/users`, sign up a user
