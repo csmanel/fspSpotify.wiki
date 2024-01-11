@@ -1,7 +1,7 @@
 Backend Routes
 
 ### html
-- `GET / -` StaticPagesController#FrontendIndex`
+- `GET /` - StaticPagesController#FrontendIndex`
 
 ### `users`
 - `GET /api/users`, return users info
