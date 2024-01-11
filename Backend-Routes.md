@@ -1,10 +1,10 @@
 Backend Routes
 
-# `users`
+### `users`
 - `GET /api/users`
 - `POST /api/users`
 
-# `session`
+### `session`
 - `get /api/session`
 - `post /api/session`
 - `delete /api/session
